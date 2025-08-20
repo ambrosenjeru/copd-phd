@@ -994,7 +994,7 @@ def show_single_prediction():
                             color = "red" if diagnosis == "COPD Positive" else "green"
                             st.markdown(f"**{model_name} Prediction:** <span style='color:{color}'>{diagnosis}</span>", unsafe_allow_html=True)
                         with col2:
-                            st.metric("Score", f"{result['prediction_score']:.3f}")
+                            st.metric("Confidence", f"{result['prediction_score']*100:.2f}")
                 
                 # AI-Powered Diagnosis Summary Section
                 st.subheader("🤖 AI-Powered Comprehensive Diagnosis Summary")
