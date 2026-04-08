@@ -1,3 +1,4 @@
 copd_image_dataset/
 __pycache__/
 *.pyc
+.env
