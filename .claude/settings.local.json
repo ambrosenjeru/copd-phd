@@ -31,7 +31,8 @@
       "Bash(cmd.exe /c \"where py\")",
       "Bash(pip --version)",
       "Bash(pip3 --version)",
-      "Bash(winget --version)"
+      "Bash(winget --version)",
+      "Bash(py train_cnn.py)"
     ],
     "deny": []
   }
